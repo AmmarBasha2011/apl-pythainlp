@@ -1,20 +1,20 @@
 {
-  "name": "pythainlp",
-  "package": "pythainlp",
-  "version": "1.0.0",
-  "title": "مكتبة pythainlp — مكتبة pythainlp للغة APL للغة APL",
-  "description": "مكتبة pythainlp للغة APL. كلمات عربية للغة APL تلف حزمة pythainlp.",
-  "entry": "pythainlp_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "pythainlp"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "pythainlp"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-pythainlp"
+ "name": "pythainlp",
+ "package": "pythainlp",
+ "version": "1.0.0",
+ "title": "مكتبة pythainlp للغة APL",
+ "description": "مكتبة pythainlp للغة APL. كلمات عربية للغة APL تلف حزمة pythainlp.",
+ "entry": "pythainlp_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "pythainlp"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "pythainlp"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-pythainlp"
 }
