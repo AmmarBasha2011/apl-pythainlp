@@ -3,7 +3,7 @@
  "package": "pythainlp",
  "version": "1.0.0",
  "title": "مكتبة pythainlp للغة APL",
- "description": "مكتبة pythainlp للغة APL. كلمات عربية للغة APL تلف حزمة pythainlp.",
+ "description": "معالجة اللغة التايلاندية بأسماء عربية: التقطيع والترجمة الصوتية.",
  "entry": "pythainlp_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
